@@ -1,0 +1,6 @@
+{
+  "name": "Sheila — Lady's Life, Lady's Choice",
+  "description": "Bilingual (English & Myanmar) premium women's fashion e-commerce prototype for Sheila.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
